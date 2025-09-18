@@ -1,0 +1,41 @@
+# SAM Configuration File
+version = 0.1
+
+[default]
+[default.global]
+[default.global.parameters]
+stack_name = "torre-hanoi"
+region = "us-east-1"
+confirm_changeset = true
+capabilities = "CAPABILITY_IAM"
+parameter_overrides = "Environment=dev"
+image_repositories = []
+
+[default.build]
+[default.build.parameters]
+cached = true
+parallel = true
+
+[default.deploy]
+[default.deploy.parameters]
+capabilities = "CAPABILITY_IAM"
+confirm_changeset = true
+fail_on_empty_changeset = false
+stack_name = "torre-hanoi"
+s3_prefix = "torre-hanoi"
+region = "us-east-1"
+parameter_overrides = "Environment=dev"
+
+[staging]
+[staging.deploy]
+[staging.deploy.parameters]
+stack_name = "torre-hanoi-staging"
+parameter_overrides = "Environment=staging"
+confirm_changeset = false
+
+[prod]
+[prod.deploy]
+[prod.deploy.parameters]
+stack_name = "torre-hanoi-prod"
+parameter_overrides = "Environment=prod"
+confirm_changeset = true

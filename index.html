@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Torre de Hanói</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Torre de Hanói</h1>
+        
+        <div class="controls">
+            <label for="diskCount">Número de discos:</label>
+            <select id="diskCount">
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+            </select>
+            <button id="resetBtn">Reiniciar</button>
+            <button id="cheatBtn">Modo Trapaça</button>
+        </div>
+
+        <div class="game-info">
+            <div>Movimentos: <span id="moveCount">0</span></div>
+            <div>Mínimo possível: <span id="minMoves">7</span></div>
+        </div>
+
+        <div class="game-board">
+            <div class="tower" id="tower1" data-tower="0">
+                <div class="base"></div>
+                <div class="pole"></div>
+                <div class="tower-label">A</div>
+            </div>
+            <div class="tower" id="tower2" data-tower="1">
+                <div class="base"></div>
+                <div class="pole"></div>
+                <div class="tower-label">B</div>
+            </div>
+            <div class="tower" id="tower3" data-tower="2">
+                <div class="base"></div>
+                <div class="pole"></div>
+                <div class="tower-label">C</div>
+            </div>
+        </div>
+
+        <div class="message" id="message"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

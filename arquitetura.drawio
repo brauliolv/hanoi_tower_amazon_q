@@ -1,0 +1,128 @@
+<mxfile host="app.diagrams.net" modified="2024-01-01T00:00:00.000Z" agent="5.0" etag="abc123" version="22.1.16" type="device">
+  <diagram name="Arquitetura Torre de Hanói" id="architecture">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- Camada de Apresentação -->
+        <mxCell id="presentation-layer" value="CAMADA DE APRESENTAÇÃO" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="50" y="50" width="700" height="40" as="geometry" />
+        </mxCell>
+        
+        <!-- HTML -->
+        <mxCell id="html" value="index.html&#xa;&#xa;• Estrutura DOM&#xa;• 3 Torres (A, B, C)&#xa;• Controles&#xa;• Área de mensagens" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12" vertex="1" parent="1">
+          <mxGeometry x="70" y="120" width="150" height="100" as="geometry" />
+        </mxCell>
+        
+        <!-- CSS -->
+        <mxCell id="css" value="style.css&#xa;&#xa;• Estilos visuais&#xa;• Animações&#xa;• Layout responsivo&#xa;• Cores dos discos" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12" vertex="1" parent="1">
+          <mxGeometry x="250" y="120" width="150" height="100" as="geometry" />
+        </mxCell>
+        
+        <!-- Camada Lógica -->
+        <mxCell id="logic-layer" value="CAMADA LÓGICA" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="50" y="260" width="700" height="40" as="geometry" />
+        </mxCell>
+        
+        <!-- JavaScript Principal -->
+        <mxCell id="javascript" value="script.js - Classe TorreHanoi&#xa;&#xa;• Gerenciamento de estado&#xa;• Lógica do jogo&#xa;• Validação de movimentos&#xa;• Interface de usuário" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=12" vertex="1" parent="1">
+          <mxGeometry x="300" y="330" width="200" height="100" as="geometry" />
+        </mxCell>
+        
+        <!-- Componentes da Classe -->
+        <mxCell id="state-management" value="Gerenciamento de Estado&#xa;&#xa;• towers[3]&#xa;• selectedTower&#xa;• selectedDisk&#xa;• moveCount&#xa;• cheatMode" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11" vertex="1" parent="1">
+          <mxGeometry x="70" y="470" width="150" height="120" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="game-logic" value="Lógica do Jogo&#xa;&#xa;• initializeGame()&#xa;• handleTowerClick()&#xa;• attemptMove()&#xa;• checkWin()&#xa;• toggleCheatMode()" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11" vertex="1" parent="1">
+          <mxGeometry x="250" y="470" width="150" height="120" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="ui-management" value="Interface&#xa;&#xa;• updateDisplay()&#xa;• showMessage()&#xa;• updateMoveCount()&#xa;• setupEventListeners()" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11" vertex="1" parent="1">
+          <mxGeometry x="430" y="470" width="150" height="120" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="validation" value="Validação&#xa;&#xa;• Regras do jogo&#xa;• Movimento válido&#xa;• Modo trapaça&#xa;• Detecção vitória" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11" vertex="1" parent="1">
+          <mxGeometry x="610" y="470" width="150" height="120" as="geometry" />
+        </mxCell>
+        
+        <!-- Fluxo de Dados -->
+        <mxCell id="data-flow" value="FLUXO DE DADOS" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="50" y="630" width="700" height="40" as="geometry" />
+        </mxCell>
+        
+        <!-- Eventos -->
+        <mxCell id="events" value="Eventos do Usuário&#xa;&#xa;• Click nas torres&#xa;• Seleção de discos&#xa;• Botão reset&#xa;• Botão trapaça&#xa;• Mudança nº discos" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11" vertex="1" parent="1">
+          <mxGeometry x="70" y="700" width="150" height="120" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="processing" value="Processamento&#xa;&#xa;• Validação movimento&#xa;• Atualização estado&#xa;• Cálculo movimentos&#xa;• Verificação vitória" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11" vertex="1" parent="1">
+          <mxGeometry x="300" y="700" width="150" height="120" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="rendering" value="Renderização&#xa;&#xa;• Atualização DOM&#xa;• Animações CSS&#xa;• Feedback visual&#xa;• Mensagens" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11" vertex="1" parent="1">
+          <mxGeometry x="530" y="700" width="150" height="120" as="geometry" />
+        </mxCell>
+        
+        <!-- Setas de conexão -->
+        <mxCell id="arrow1" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="html" target="javascript">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="390" y="400" as="sourcePoint" />
+            <mxPoint x="440" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <mxCell id="arrow2" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="css" target="javascript">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="390" y="400" as="sourcePoint" />
+            <mxPoint x="440" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <mxCell id="arrow3" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="javascript" target="state-management">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="390" y="500" as="sourcePoint" />
+            <mxPoint x="440" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <mxCell id="arrow4" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="javascript" target="game-logic">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="390" y="500" as="sourcePoint" />
+            <mxPoint x="440" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <mxCell id="arrow5" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="javascript" target="ui-management">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="390" y="500" as="sourcePoint" />
+            <mxPoint x="440" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <mxCell id="arrow6" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="javascript" target="validation">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="390" y="500" as="sourcePoint" />
+            <mxPoint x="440" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <mxCell id="arrow7" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="events" target="processing">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="390" y="750" as="sourcePoint" />
+            <mxPoint x="440" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <mxCell id="arrow8" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing" target="rendering">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="390" y="750" as="sourcePoint" />
+            <mxPoint x="440" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
